@@ -20,7 +20,7 @@ HTML5
 Plain text
 Guru-Coffee-Shop/
 │
-├── index.html
+├── coffeeshop.html
 └── README.md
 
 🎯 Learning Outcomes
